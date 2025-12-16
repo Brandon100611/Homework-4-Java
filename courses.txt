@@ -1,0 +1,43 @@
+42
+ACC 2111 Foundations of Financial Accounting
+ACC 2112 Foundations of Managerial Accounting
+ACC 3112 Financial Accounting II
+ACC 4511 Auditing
+ARH 1100 Survey of Art and Architecture
+ARH 3780 Modern Art
+ART 1102 Production Practicum II
+ART 1150 Principles of Game Design
+ART 2215 Storytelling for the Screen
+ART 2225 User Experience Design
+BIO 1000 Biology for Your Life
+BIO 1520 Introduction to Marine Biology
+BIO 3710 Microbiology
+BIO 4240 Seminar in Biotechnology
+BIO 4330 Techniques in Protein Purification
+BUS 2217 Principles of Management
+BUS 3960 Professional Development
+CRM 2280 Introduction to Criminal Justice
+CSC 1980 Exploring Computer Science
+CSC 2290 Object-Oriented Programming
+CSC 3310 Computer Organization and Architecture
+CSC 3810 Principles of Computer Networking
+COM 1500 Fundamentals of Speech
+ENG 1005 Writing about your Self(ie)
+FIN 3453 Managerial Finance
+GER 1101 First Semester German
+HON 1701 Speaking on Contemporary Social Issues
+MAT 2022 Elementary Statistics
+MAT 2050 Applied Calculus
+MAT 2312 Calculus II
+MUS 2211 Symphony Band
+MUS 2237 Brass
+PED 2005 Beginning Golf
+PED 2015 Beginning Weight Training and Conditioning
+PED 3019 Coaching Softball
+POS 4960 Internship in Political Science
+PSY 1106 Psychology and the Social World
+PSY 1500 Psychological Investigations of the Social World
+REL 2215 Old Testament
+SOC 1100 Introduction to Sociology
+SPA 1101 First Semester Spanish
+THE 1050 Introduction to the Theatre
